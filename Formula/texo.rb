@@ -1,25 +1,25 @@
 class Texo < Formula
   desc "A terminal workspace for LaTeX resumes with PDF preview and AI assistance"
   homepage "https://github.com/hexaquarks/texo"
-  version "0.4.0"
+  version "0.5.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hexaquarks/texo/releases/download/v0.4.0/texo-aarch64-apple-darwin.tar.gz"
-      sha256 "3ed387468f1cf34dad8c7f55460c55ff2de5b951d4e1ba0f5ef26ccd5a6fa653"
+      url "https://github.com/hexaquarks/texo/releases/download/v0.5.0/texo-aarch64-apple-darwin.tar.gz"
+      sha256 "4bcd1cea6322886fe23a59a6b2efb1e2b34aadac8f3b47751f99b70f4348a7cb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hexaquarks/texo/releases/download/v0.4.0/texo-x86_64-apple-darwin.tar.gz"
-      sha256 "c054d03889260e06a73941d6981b93456d270f72f648013ec6d00e54c53c4700"
+      url "https://github.com/hexaquarks/texo/releases/download/v0.5.0/texo-x86_64-apple-darwin.tar.gz"
+      sha256 "f245fcca1c2c7b6ff0c963691d0ea1d7b2e886b70e3f47bc1994b17690c03121"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hexaquarks/texo/releases/download/v0.4.0/texo-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7b32fffe64e1a9ecf61e12b5bad2dd73e2eef13699a224e9ea419e38056782d2"
+      url "https://github.com/hexaquarks/texo/releases/download/v0.5.0/texo-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8b08b9d6e82858dfe4ced7874d9ffd9201934d6d9a61deafa2cf4f31fcda30c4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hexaquarks/texo/releases/download/v0.4.0/texo-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "327d0369aaa4490d4127c5cc5eee526f8c8bbd763c2d4ee25bfb55b901236acf"
+      url "https://github.com/hexaquarks/texo/releases/download/v0.5.0/texo-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "eb07ee81021f98af3734dbd64bcc28c010d50b10680456f83839a81f5f5b761d"
     end
   end
   license "MIT"
