@@ -1,20 +1,20 @@
 class Didakt < Formula
-  desc "Terminal workspace for reading, organizing and discussing arXiv papers"
+  desc "Terminal workspace for discovering, reading and organizing research papers"
   homepage "https://github.com/hexaquarks/didakt"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   depends_on "mupdf-tools"
 
   on_macos do
     on_arm do
-      url "https://github.com/hexaquarks/didakt/releases/download/v0.1.0/didakt-aarch64-apple-darwin.tar.gz"
-      sha256 "9cd5177d5b9a089dffa11d938f5abbdf54cfe12c9e5549e3c8258c8abf23e314"
+      url "https://github.com/hexaquarks/didakt/releases/download/v0.2.0/didakt-aarch64-apple-darwin.tar.gz"
+      sha256 "71700158143b47fa1643a1bdb3da3039efbc3e64eabb9b27f39ab6b28647d8eb"
     end
 
     on_intel do
-      url "https://github.com/hexaquarks/didakt/releases/download/v0.1.0/didakt-x86_64-apple-darwin.tar.gz"
-      sha256 "685ba8d69bdfa6e11fc6f9db85e53cc5468e6d6f7bb1eba719adf436c1f02243"
+      url "https://github.com/hexaquarks/didakt/releases/download/v0.2.0/didakt-x86_64-apple-darwin.tar.gz"
+      sha256 "f689ec541ca16278fce048884662e3d19612212bcb402cb3ab372fe5d31a9a89"
     end
   end
 
@@ -22,13 +22,13 @@ class Didakt < Formula
     depends_on "dbus"
 
     on_arm do
-      url "https://github.com/hexaquarks/didakt/releases/download/v0.1.0/didakt-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "81cc636025676195dd45e1a862df3073d56fd7e01eee3a1b2047c863f3a4b549"
+      url "https://github.com/hexaquarks/didakt/releases/download/v0.2.0/didakt-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e13fe794995032b766c744b55839649a5934de46930d25da5016c9425f98999a"
     end
 
     on_intel do
-      url "https://github.com/hexaquarks/didakt/releases/download/v0.1.0/didakt-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ebaa1be52c25bf0d93dc2e1903aa2ca7d878c3911067274ef450c4ee68ce1c63"
+      url "https://github.com/hexaquarks/didakt/releases/download/v0.2.0/didakt-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "33ad7019e057f5817d7ad15cc974ad2f38281fea9a48e4d04b727db34ac4cd75"
     end
   end
 
