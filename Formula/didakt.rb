@@ -1,20 +1,20 @@
 class Didakt < Formula
   desc "Terminal workspace for discovering, reading and organizing research papers"
   homepage "https://github.com/hexaquarks/didakt"
-  version "0.5.0"
+  version "0.5.1"
   license "MIT"
 
   depends_on "mupdf-tools"
 
   on_macos do
     on_arm do
-      url "https://github.com/hexaquarks/didakt/releases/download/v0.5.0/didakt-aarch64-apple-darwin.tar.gz"
-      sha256 "639472e3cafdf0fde94b15577370a40ddaeb2b2159bd783d7be1d2764d4b9f82"
+      url "https://github.com/hexaquarks/didakt/releases/download/v0.5.1/didakt-aarch64-apple-darwin.tar.gz"
+      sha256 "20160c41200e1dedd2da2b46d97ee8c3e1098efe871597da08772111de772622"
     end
 
     on_intel do
-      url "https://github.com/hexaquarks/didakt/releases/download/v0.5.0/didakt-x86_64-apple-darwin.tar.gz"
-      sha256 "83e9bb0de0650ac9ff2471d1a6b38200f4d3e81af6557cd5039e1f99a64fa7b7"
+      url "https://github.com/hexaquarks/didakt/releases/download/v0.5.1/didakt-x86_64-apple-darwin.tar.gz"
+      sha256 "b340738606015dc4dd3e296a8041eb4821e67d01ed9258bebc7439db8f51db54"
     end
   end
 
@@ -22,13 +22,13 @@ class Didakt < Formula
     depends_on "dbus"
 
     on_arm do
-      url "https://github.com/hexaquarks/didakt/releases/download/v0.5.0/didakt-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "11e02405d39aa9a827b1f7e7889b743606ff95e3385ba35284ff255d4f717250"
+      url "https://github.com/hexaquarks/didakt/releases/download/v0.5.1/didakt-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3d95c9f03d4f593c0d29ee0032a3796c7547fec8031db86f7680064b9b3fd73b"
     end
 
     on_intel do
-      url "https://github.com/hexaquarks/didakt/releases/download/v0.5.0/didakt-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "123cd8acca676d21d522207de392f20257a5d73704964874e3a22b8ba1b903b3"
+      url "https://github.com/hexaquarks/didakt/releases/download/v0.5.1/didakt-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cc5c98da9841109e13ad210c5495777948c0a02d033022a2c677cac78d149d05"
     end
   end
 
